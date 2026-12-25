@@ -1,0 +1,10 @@
+title: "x42 DSP UI"
+version: "0.1.0"
+icon: "Art/zui_control_widget_x42.png"
+author: "dmtry3"
+license: "GPL-3.0-or-later"
+source_url: "https://github.com/dmtry3/x42.zyngui.git"
+size: "132 KB"
+content: "zynthian-plugins/lv2-widgets/x42.zyngui.lv2"
+description: |
+  Touch workstation widgets for the x42 DSP LV2 plugin suite (14 plugins: Comp, DPL, EQ, Autotune, Whirl, IR Convolver) on Zynthian Tomita.

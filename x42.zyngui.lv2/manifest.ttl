@@ -1,0 +1,100 @@
+@prefix ui:     <http://lv2plug.in/ns/extensions/ui#> .
+@prefix zyngui: <http://zynthian.org/ns/lv2/zyngui#> .
+
+<http://gareus.org/oss/lv2/zeroconvolv#CfgMono> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgmono> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgmono>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_zeroconvolv_cfgmono.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_zeroconvolv_cfgmono.html> .
+
+<http://gareus.org/oss/lv2/zeroconvolv#CfgMonoToStereo> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgmonotostereo> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgmonotostereo>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_zeroconvolv_cfgmonotostereo.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_zeroconvolv_cfgmonotostereo.html> .
+
+<http://gareus.org/oss/lv2/zeroconvolv#CfgStereo> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgstereo> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_zeroconvolv_cfgstereo>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_zeroconvolv_cfgstereo.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_zeroconvolv_cfgstereo.html> .
+
+<http://gareus.org/oss/lv2/b_whirl#extended> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_b_whirl_extended> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_b_whirl_extended>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_b_whirl_extended.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_b_whirl_extended.html> .
+
+<http://gareus.org/oss/lv2/b_whirl#simple> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_b_whirl_simple> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_b_whirl_simple>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_b_whirl_simple.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_b_whirl_simple.html> .
+
+<http://gareus.org/oss/lv2/fat1> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_fat1> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_fat1>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_fat1.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_fat1.html> .
+
+<http://gareus.org/oss/lv2/fat1#microtonal> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_fat1_microtonal> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_fat1_microtonal>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_fat1_microtonal.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_fat1_microtonal.html> .
+
+<http://gareus.org/oss/lv2/fat1#scales> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_fat1_scales> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_fat1_scales>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_fat1_scales.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_fat1_scales.html> .
+
+<http://gareus.org/oss/lv2/darc#mono> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_darc_mono> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_darc_mono>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_darc_mono.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_darc_mono.html> .
+
+<http://gareus.org/oss/lv2/darc#stereo> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_darc_stereo> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_darc_stereo>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_darc_stereo.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_darc_stereo.html> .
+
+<http://gareus.org/oss/lv2/dpl#mono> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_dpl_mono> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_dpl_mono>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_dpl_mono.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_dpl_mono.html> .
+
+<http://gareus.org/oss/lv2/dpl#stereo> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_dpl_stereo> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_dpl_stereo>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_dpl_stereo.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_dpl_stereo.html> .
+
+<http://gareus.org/oss/lv2/fil4#mono> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_fil4_mono> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_fil4_mono>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_fil4_mono.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_fil4_mono.html> .
+
+<http://gareus.org/oss/lv2/fil4#stereo> ui:ui <http://zynthian.org/plugins/zyngui/user/x42#x42_fil4_stereo> .
+<http://zynthian.org/plugins/zyngui/user/x42#x42_fil4_stereo>
+	a zyngui:widget ;
+	ui:binary <zynthian_widget_x42_fil4_stereo.py> ;
+	zyngui:apiVersion 1 ;
+	zyngui:help <zynthian_widget_x42_fil4_stereo.html> .
